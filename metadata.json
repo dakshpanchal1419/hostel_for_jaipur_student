@@ -1,0 +1,7 @@
+{
+  "name": "PinkCity Stays - Jaipur Hostel & PG Finder",
+  "description": "Comprehensive Jaipur Hostel & PG platform for students, professionals, backpackers, owners, and admins, with coaching hub filters, transparent pricing, interactive maps, PRD & database architecture.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
